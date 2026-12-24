@@ -1,47 +1,47 @@
 format = 1
 id = "hub_pack"
-name = "Hub Server Pack"
-version = "1.0.0"
-description = "The client mods for the Hub server in one install: login check, server keys and perk screens, stack sizes, building, schematics, Create and a map."
+name = "Progress: Server Pack"
+version = "2.0.0"
+description = "The client mods of the Progress server in one install: login check, server keys and perk screens, stack sizes, building, schematics, Create and a map."
 authors = ["roman25565"]
-game = "26.3"
+game = "26.4.1"
 
 [[mods]]
 id = "hub_authme"
-version = "0.6.0"
-sha256 = "d7b96711791c30024e9f436a44fdb2ec9160859d26f0b635873e8050f28836ed"
+version = "0.6.1"
+sha256 = "ad975912e246f63731cfd2a4ad1200a328826616f792c1e5a93b7595a4c0db36"
 
 [[mods]]
 id = "serverkeys"
-version = "0.14.5"
-sha256 = "8180e3a1f29efd80fc892e3d59fddc8ad13e93dcf6b432f94a6806a6c7c2f751"
+version = "0.14.6"
+sha256 = "5630c5dfcf8aa1ef868f36a55550d35fa584b3c526e588d998d56ec5eeb19a8d"
 
 [[mods]]
 id = "stackoptimized"
-version = "2.2.0"
-sha256 = "18f4e1c3e9413f36fc7899831fb5ef5ef0518b6b5f2677e457a0436a2824f6ac"
+version = "2.2.1"
+sha256 = "9a8fb879837a734d7f8fe73bee509e927ccd5d4e9f422938f18c203e9e3b4d60"
 
 [[mods]]
 id = "hub_effortless"
-version = "0.4.1"
-sha256 = "c4c9275e341769a5ab308ecc812d8962db08c49e015ab8bea31997edcec019cd"
+version = "0.4.2"
+sha256 = "27c244ea4e16ac04fdcd01f71e05e5dde0ea08a04f24936ebbca26ec9d6d9c36"
 
 [[mods]]
-id = "horizonmatica"
-version = "0.5.5"
-sha256 = "3005e04f80ef0666cdb95fa55d531611c8aba46f0c960caab5dc21badf99eaa2"
+id = "horizonmatica_plus"
+version = "0.6.2"
+sha256 = "e8e62e29bd4dd9a4c70c5a9f9ce6fd64a33e1e00d73fcddd19d08b390bd87232"
 
 [[mods]]
 id = "perkgate_horizonmatica"
-version = "0.2.1"
-sha256 = "864475a371ed2f2f459eb37f72f096a07c05840da56391ffec9719ab2cd97c6e"
+version = "0.3.0"
+sha256 = "d46b096e1ebe19839e20976e72879219aa8ad434a74ba5b09ef414d0d544ea92"
 
 [[mods]]
 id = "hub_atlas"
-version = "0.4.1-hub.3"
-sha256 = "fbcd63b636419a30c2d418aa628052c1c3b19a8bb7345a023180e04327d44ce3"
+version = "0.4.1-hub.4"
+sha256 = "05f2137d0094afdf47fa3b9510d3b19867f8b5483973ffbf7eb07f11ff1fd32e"
 
 [[mods]]
 id = "create_rs"
-version = "0.1.7"
-sha256 = "12640c12afcc3acaf0adfb72b7c9734b443db5593533b990cbe0c44b2526c076"
+version = "0.1.10"
+sha256 = "f7e3c4b6944a970b091ba50807ccdba6ddf1f1e4fa77426486dd162cd095ff06"
