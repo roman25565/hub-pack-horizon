@@ -1,7 +1,7 @@
 # Progress: Server Pack
 
 A modpack for [Horizon](https://playhorizon.dev) (Minecraft: Java Edition 26.4.1 in Rust): the client mods of the
-Progress server in one install. Pack id: `hub_pack`, version 2.2.1, for Horizon 26.4.1 (Nightly 2026-12-24, `ee172b7`,
+Progress server in one install. Pack id: `hub_pack`, version 2.3.0, for Horizon 26.4.1 (Nightly 2026-12-24, `ee172b7`,
 or later) and launcher 0.2.125 or newer. The same set comes as the mod [`progress`](https://playhorizon.dev/mods/progress).
 
 Every mod is its own project in the Horizon registry, with its own page, source and licence; the pack only pins
@@ -16,6 +16,7 @@ their versions and checksums. Nothing else is downloaded.
 | [Horizonmatica+](https://playhorizon.dev/mods/horizonmatica_plus) `horizonmatica_plus` (from keksi2k's Horizonmatica) | 0.6.3 | schematics and the printer | [roman25565/horizonmatica-plus](https://github.com/roman25565/horizonmatica-plus) |
 | [Progress: Printer Gate](https://playhorizon.dev/mods/perkgate_horizonmatica) `perkgate_horizonmatica` | 0.3.1 | Horizonmatica+ opens with a server perk | [roman25565/perkgate-horizonmatica-horizon](https://github.com/roman25565/perkgate-horizonmatica-horizon) |
 | [Progress: Atlas](https://playhorizon.dev/mods/hub_atlas) `hub_atlas` | 0.4.1-hub.4 | minimap and world map (surface only) | [roman25565/hub-atlas-horizon](https://github.com/roman25565/hub-atlas-horizon) |
+| [FPS Profiler](https://playhorizon.dev/mods/fpsprof) `fpsprof` | 0.3.0 | `/fps`; once a minute tells the server the FPS, long frames, ping and blocks it put back (off: `/fps report off`) | see its registry page |
 | [Create](https://playhorizon.dev/mods/create_rs) `create_rs` (leanwrldd) | 0.1.10 | Create | see its registry page |
 
 **Overrides:** only `horizon-mods/.horizon-mod-data/horizonmatica_plus/tool` = `false` (Horizonmatica+'s selection
