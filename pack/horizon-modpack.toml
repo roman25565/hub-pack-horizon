@@ -1,7 +1,7 @@
 format = 1
 id = "hub_pack"
 name = "Progress: Server Pack"
-version = "2.1.0"
+version = "2.2.0"
 description = "The client mods of the Progress server in one install: login check, server keys and perk screens, stack sizes, building, schematics, Create and a map."
 authors = ["roman25565"]
 game = "26.4.1"
@@ -23,18 +23,18 @@ sha256 = "a54b89331c9296c3f007f060bb557260002688d3fa850f834c3829b1a51ded66"
 
 [[mods]]
 id = "hub_effortless"
-version = "0.4.2"
-sha256 = "27c244ea4e16ac04fdcd01f71e05e5dde0ea08a04f24936ebbca26ec9d6d9c36"
+version = "0.4.3"
+sha256 = "d154928f8fda978d2b7c78645c46436354e981261265bca0096dbf8ab1060f4d"
 
 [[mods]]
 id = "horizonmatica_plus"
-version = "0.6.2"
-sha256 = "e8e62e29bd4dd9a4c70c5a9f9ce6fd64a33e1e00d73fcddd19d08b390bd87232"
+version = "0.6.3"
+sha256 = "9f8618c70f22ef1b91d6c2c1ecea6d77d9a429b603252ece4eed93c7bdd5ae3f"
 
 [[mods]]
 id = "perkgate_horizonmatica"
-version = "0.3.0"
-sha256 = "d46b096e1ebe19839e20976e72879219aa8ad434a74ba5b09ef414d0d544ea92"
+version = "0.3.1"
+sha256 = "56f3658651f19d6002ab90afea474da1b4c8bc0f4927fe60211ba82c7456de20"
 
 [[mods]]
 id = "hub_atlas"
