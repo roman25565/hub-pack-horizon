@@ -1,7 +1,7 @@
 format = 1
 id = "hub_pack"
 name = "Progress: Server Pack"
-version = "2.3.0"
+version = "2.3.1"
 description = "The client mods of the Progress server in one install: login check, server keys and perk screens, stack sizes, building, schematics, Create and a map."
 authors = ["roman25565"]
 game = "26.4.1"
@@ -38,8 +38,8 @@ sha256 = "56f3658651f19d6002ab90afea474da1b4c8bc0f4927fe60211ba82c7456de20"
 
 [[mods]]
 id = "hub_atlas"
-version = "0.4.1-hub.4"
-sha256 = "05f2137d0094afdf47fa3b9510d3b19867f8b5483973ffbf7eb07f11ff1fd32e"
+version = "0.4.1-hub.5"
+sha256 = "1127afed6923c61b719ae0528a9900ae4640ed7c80d86b50575bcd9c2f3b5f66"
 
 [[mods]]
 id = "fpsprof"
